@@ -58,7 +58,7 @@ body {
 .btn {
   display: inline-block;
   padding: 0.75rem 1.5rem;
-  background: #ff4d00;
+  background: #5ce1e6;
   color: #fff;
   text-decoration: none;
   border-radius: 4px;
@@ -79,7 +79,7 @@ body {
 .section h2 {
   font-size: 1.8rem;
   margin-bottom: 1rem;
-  border-left: 4px solid #ff4d00;
+  border-left: 4px solid #5ce1e6;
   padding-left: 0.75rem;
 }
 
