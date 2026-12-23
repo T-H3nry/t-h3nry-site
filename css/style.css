@@ -46,8 +46,12 @@ body {
 }
 
 .hero h2 {
-  font-size: 2.5rem;
-  margin-bottom: 0.5rem;
+  font-family: 'Anton', sans-serif;
+  font-size: 4rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  line-height: 1.05;
+  margin-bottom: 0.75rem;
 }
 
 .hero p {
@@ -57,13 +61,20 @@ body {
 
 .btn {
   display: inline-block;
-  padding: 0.75rem 1.5rem;
-  background: #5ce1e6;
-  color: #fff;
+  padding: 0.8rem 1.8rem;
+  background: #4de8f4;
+  color: #0a0a0a;
   text-decoration: none;
   border-radius: 4px;
-  font-weight: 600;
+  font-family: 'Anton', sans-serif;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   margin: 0.25rem;
+}
+
+.btn:hover {
+  background: #2bc7d3;
 }
 
 .btn:hover {
@@ -77,12 +88,14 @@ body {
 }
 
 .section h2 {
-  font-size: 1.8rem;
+  font-family: 'Anton', sans-serif;
+  font-size: 2.4rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   margin-bottom: 1rem;
-  border-left: 4px solid #5ce1e6;
+  border-left: 4px solid #4de8f4;
   padding-left: 0.75rem;
 }
-
 .links {
   margin-top: 1.5rem;
 }
@@ -145,8 +158,11 @@ body {
 }
 
 .slide-info h3 {
+  font-family: 'Anton', sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   margin-bottom: 0.75rem;
-  font-size: 1.4rem;
   color: #fff;
 }
 
