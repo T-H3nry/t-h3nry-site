@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T-H3nry | Music</title>
+  <meta name="description" content="Stream the latest releases from T-H3NRY. Discography, featured single, and tour dates.">
+  <link rel="icon" type="image/png" href="images/logo-no-bg.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-music">
+
+  <!-- Top Nav Bar -->
+  <header class="m-header">
+    <a href="index.html" class="m-brand">
+      <img src="images/logo-no-bg.png" alt="T-H3nry">
+    </a>
+    <nav class="m-nav">
+      <a href="index.html">Home</a>
+      <a href="music.html" class="active">Music</a>
+      <a href="https://your-shopify-store.myshopify.com" target="_blank" rel="noopener">Store</a>
+      <a href="#tour">Tour</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" onclick="toggleNav()" aria-label="Menu">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <nav class="fs-nav" id="fsNav">
+    <a href="index.html">Home</a>
+    <a href="music.html">Music</a>
+    <a href="https://t-h3nry.bandcamp.com" target="_blank" rel="noopener">Store</a>
+    <a href="#tour">Tour</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- 1. Marquee Ticker -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <span>NEW SINGLE “GOD WAYS” DROPPING SOON</span>
+      <span>NEW SINGLE “GOD WAYS” DROPPING SOON</span>
+      <span>NEW SINGLE “GOD WAYS” DROPPING SOON</span>
+      <span>NEW SINGLE “GOD WAYS” DROPPING SOON</span>
+    </div>
+  </div>
+
+  <!-- 2. Hero Banner -->
+  <section class="m-hero">
+    <div class="m-hero-bg" style="background-image: url('images/new-release.png');"></div>
+    <div class="m-hero-overlay"></div>
+    <div class="m-hero-content">
+      <span class="m-kicker">NEW SINGLE DROPPING SOON</span>
+      <h1>GOD WAYS</h1>
+      <a class="btn" href="https://t-h3nry.set.bio/" target="_blank" rel="noopener">SUBSCRIBE FOR THE UPDATES</a>
+    </div>
+  </section>
+
+  <!-- 3. /DISCOGRAPHY — More Releases -->
+  <section class="m-section" id="releases">
+    <div class="m-section-head">
+      <span class="slash-tag">/DISCOGRAPHY</span>
+      <h2>More Releases</h2>
+      <p>Stream or buy the latest singles from T-H3NRY.</p>
+    </div>
+
+    <div class="releases-grid">
+      <article class="release-card">
+        <img src="images/hide-away-art.jpg" alt="Hide Away">
+        <h3>Hide Away</h3>
+        <span class="release-artist">T-H3nry</span>
+        <a class="btn btn-sm" href="https://ffm.to/hideaway_16" target="_blank" rel="noopener">Listen Now</a>
+      </article>
+
+      <article class="release-card">
+        <img src="images/grace-art.jpg" alt="Grace">
+        <h3>Grace</h3>
+        <span class="release-artist">T-H3nry</span>
+        <a class="btn btn-sm" href="https://ffm.to/grace_18" target="_blank" rel="noopener">Listen Now</a>
+      </article>
+
+      <article class="release-card">
+        <img src="images/njo.jpg" alt="Not Just Ok">
+        <h3>Not Just Ok</h3>
+        <span class="release-artist">T-H3nry</span>
+        <a class="btn btn-sm" href="https://ffm.to/notjustok_21" target="_blank" rel="noopener">Listen Now</a>
+      </article>
+
+      <article class="release-card">
+        <img src="images/drop-outs.jpg" alt="Drop Outs">
+        <h3>Drop Outs</h3>
+        <span class="release-artist">T-H3nry</span>
+        <a class="btn btn-sm" href="https://ffm.to/drop-outs" target="_blank" rel="noopener">Listen Now</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4. Featured Release -->
+      <!-- 4. LATEST YOUTUBE VIDEOS -->
+  <section class="m-section" id="videos">
+    <div class="m-section-head">
+      <span class="slash-tag">/VIDEOS</span>
+      <h2>Latest Videos</h2>
+      <p>Watch the latest official visuals from T-H3nry on YouTube.</p>
+    </div>
+
+    <div class="videos-grid">
+      <!-- Replace VIDEO_ID_1 with your actual 11-character YouTube ID -->
+      <div class="video-card">
+        <div class="video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/B151VAUZR8Y"
+            title="T-H3nry - Not Just Ok"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <h3>Not Just Ok (Official Visual)</h3>
+      </div>
+
+      <!-- Replace VIDEO_ID_2 with your actual 11-character YouTube ID -->
+      <div class="video-card">
+        <div class="video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/qNiJxke1Q9U"
+            title="T-H3nry - Hide Away"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <h3>Hide Away (Official Video)</h3>
+      </div>
+
+      <!-- Replace VIDEO_ID_3 with your actual 11-character YouTube ID -->
+      <div class="video-card">
+        <div class="video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/pwX4iqiCxL4"
+            title="T-H3nry - Drop Outs"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <h3>Drop Outs (Official Video)</h3>
+      </div>
+    </div>
+
+    <div class="videos-cta">
+      <a class="btn" href="https://www.youtube.com/channel/UC9uHzjnARvCW4TxwdII818Q" target="_blank" rel="noopener">View All on YouTube</a>
+    </div>
+  </section>
+
+  <!-- 5. /TOUR -->
+  <section class="m-section" id="tour">
+    <div class="m-section-head">
+      <span class="slash-tag">/TOUR</span>
+      <h2>Upcoming Shows</h2>
+      <p>Live performances and booking dates.</p>
+    </div>
+
+    <div class="tour-table">
+      <div class="tour-row">
+        <div class="tour-date">TBA</div>
+        <div class="tour-venue">
+          <strong>No Upcoming Performances Currently</strong>
+          <span>Booking inquiries welcome via music@t-h3nry.com</span>
+        </div>
+        <a class="btn btn-sm" href="mailto:music@t-h3nry.com?subject=Booking%20Inquiry%20-%20T-H3NRY">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. /CONTACT -->
+  <section class="m-section" id="contact">
+    <div class="m-section-head">
+      <span class="slash-tag">/CONTACT</span>
+      <h2>Management &amp; Booking</h2>
+    </div>
+    <div class="contact-box">
+      <a href="mailto:music@t-h3nry.com" class="contact-email">music@t-h3nry.com</a>
+      <a class="btn" href="mailto:music@t-h3nry.com">Send Email</a>
+    </div>
+  </section>
+
+  <footer class="m-footer">
+    <img src="images/logo-no-bg.png" alt="T-H3nry" class="footer-logo">
+    <p>&copy; 2026 Henricsville Records, a DBA of Henricsville Holding LLC. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('fsNav').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
